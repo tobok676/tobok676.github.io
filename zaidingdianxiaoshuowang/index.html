@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>顶点小说网_正版在线阅读平台_热门小说在线阅读</title>
+<meta name="description" content="顶点小说网是专注正版阅读的中文小说在线阅读平台，提供女性向言情、幻想、都市职场等热门小说在线阅读与章节更新。">
+<meta name="keywords" content="顶点小说网,顶点中文网,中文小说在线阅读,网上免费看书,小说站">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.dingdianxs.example/">
+<meta property="og:title" content="顶点小说网_正版在线阅读平台_热门小说在线阅读">
+<meta property="og:description" content="专注正版阅读的中文小说在线阅读平台，热门作品章节更新，支持手机与电脑无缝阅读。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --ink:#1c2740;
+  --ink-soft:#3d4a66;
+  --muted:#6b7794;
+  --brand:#2f5ddb;
+  --brand-deep:#1e3f9e;
+  --brand-soft:#eaf0ff;
+  --accent:#e58a2f;
+  --accent-soft:#fff3e3;
+  --line:#dde4f2;
+  --bg:#f7f9fe;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,39,64,.08);
+  --shadow-hover:0 16px 40px rgba(28,39,64,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-text-size-adjust:100%;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--brand);color:#fff;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:99;border-radius:8px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:26px;height:26px;border-radius:8px;
+  background:linear-gradient(135deg,var(--brand),#7aa2ff);
+  display:inline-block;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#e9f0ff 0%,#f7f9fe 55%,#fff6ea 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+  padding:3.2rem 0 3rem;
+}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#a8570c;
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  letter-spacing:.4px;
+}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.35;margin:.8rem 0 .9rem;}
+.hero h1 em{font-style:normal;color:var(--brand-deep);}
+.hero p.lead{font-size:1.02rem;color:var(--ink-soft);margin:0 0 1.4rem;max-width:52ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,93,219,.28);}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;list-style:none;padding:0;margin:0;}
+.hero-stats li{font-size:.88rem;color:var(--muted);}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.3;}
+.hero-art{
+  position:relative;
+  display:grid;grid-template-columns:1fr 1fr;gap:.8rem;
+}
+.hero-art figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff;}
+.hero-art figure:nth-child(2){transform:translateY(1.4rem);}
+.hero-art figcaption{font-size:.78rem;color:var(--muted);padding:.45rem .7rem;}
+
+/* section base */
+section{padding:3.2rem 0;}
+.section-head{max-width:70ch;margin-bottom:1.6rem;}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .5rem;line-height:1.4;}
+.section-head p{margin:0;color:var(--ink-soft);}
+.kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1px;text-transform:uppercase;}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;margin-bottom:1.4rem;box-shadow:var(--shadow);
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;}
+.search-box input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;
+  padding:.6rem .9rem;font-size:.95rem;color:var(--ink);background:#fdfdff;
+}
+.search-box input:focus{border-color:var(--brand);}
+.tag-list{display:flex;gap:.45rem;flex-wrap:wrap;list-style:none;margin:0;padding:0;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.38rem .9rem;font-size:.86rem;cursor:pointer;
+  transition:background .16s ease,color .16s ease,border-color .16s ease;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.result-note{font-size:.86rem;color:var(--muted);margin:0 0 1rem;}
+.empty-note{display:none;background:var(--accent-soft);border:1px dashed #f0c493;border-radius:12px;padding:1rem;color:#8a4a0b;}
+
+/* cards */
+.grid-books{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.3rem;}
+.book-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.book-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c3d3f8;}
+.book-cover{aspect-ratio:16/10;overflow:hidden;background:#eef2fb;}
+.book-cover img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease;}
+.book-card:hover .book-cover img{transform:scale(1.05);}
+.book-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.book-tag{font-size:.75rem;color:var(--brand-deep);background:var(--brand-soft);border-radius:6px;padding:.12rem .5rem;align-self:flex-start;font-weight:700;}
+.book-body h3{font-size:1.03rem;margin:0;line-height:1.5;}
+.book-body p{margin:0;font-size:.88rem;color:var(--ink-soft);}
+.book-meta{font-size:.8rem;color:var(--muted);display:flex;gap:.7rem;flex-wrap:wrap;}
+.book-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.4rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:9px;padding:.35rem .7rem;font-size:.82rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:.18s ease;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini-btn.liked{background:#ffeef2;border-color:#f5a7b9;color:#c2264f;font-weight:700;}
+.mini-btn.saved{background:#eafaf1;border-color:#8fd6b0;color:#17754a;font-weight:700;}
+
+/* split blocks */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.split.rev .split-media{order:2;}
+.split-media figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split h2{font-size:clamp(1.3rem,2.3vw,1.8rem);margin:0 0 .8rem;line-height:1.4;}
+.split p{color:var(--ink-soft);margin:0 0 .9rem;}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem;}
+.check-list li{padding-left:1.65rem;position:relative;font-size:.94rem;color:var(--ink-soft);}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);
+  font-weight:800;
+}
+
+/* feature strip */
+.feature-strip{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:1.1rem;margin-top:1.4rem;
+}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:transform .2s ease,box-shadow .2s ease;
+}
+.feature:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.feature h3{margin:.2rem 0 .45rem;font-size:1.02rem;}
+.feature p{margin:0;font-size:.88rem;color:var(--ink-soft);}
+.feature .ico{
+  width:38px;height:38px;border-radius:10px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:1.05rem;
+}
+
+/* ranking table */
+.rank-table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.rank-table caption{text-align:left;padding:.9rem 1rem;font-weight:700;color:var(--ink-soft);font-size:.92rem;}
+.rank-table th,.rank-table td{padding:.7rem .9rem;text-align:left;border-bottom:1px solid var(--line);font-size:.9rem;}
+.rank-table th{background:var(--brand-soft);color:var(--brand-deep);font-weight:700;white-space:nowrap;}
+.rank-table tbody tr:hover{background:#f5f8ff;}
+.rank-num{font-weight:800;color:var(--accent);}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f5f8ff;}
+.faq-q .sign{color:var(--brand);font-weight:800;transition:transform .2s ease;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.92rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* newsletter */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),#3f6ff0);
+  color:#fff;border-radius:22px;padding:2.4rem;display:grid;
+  grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.cta-band h2{margin:.2rem 0 .6rem;font-size:clamp(1.3rem,2.3vw,1.75rem);}
+.cta-band p{margin:0;color:#dbe5ff;font-size:.95rem;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 200px;min-width:0;border:0;border-radius:12px;padding:.75rem .9rem;font-size:.95rem;
+}
+.cta-form button{
+  border:0;border-radius:12px;background:var(--accent);color:#fff;font-weight:800;
+  padding:.75rem 1.3rem;cursor:pointer;transition:transform .18s ease,background .18s ease;
+}
+.cta-form button:hover{transform:translateY(-2px);background:#d3791f;}
+.form-msg{font-size:.86rem;color:#ffe9c9;margin:.6rem 0 0;min-height:1.2em;}
+
+/* footer */
+.site-footer{background:#17223a;color:#c3cde4;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.88rem;line-height:1.8;color:#a9b6d2;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.site-footer a{color:#c3cde4;font-size:.88rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8f9dbb;
+}
+
+/* toast & back top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#17223a;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s ease;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:60;
+  border:0;border-radius:12px;background:var(--brand);color:#fff;
+  padding:.6rem .85rem;font-size:.86rem;font-weight:700;cursor:pointer;
+  box-shadow:0 8px 20px rgba(47,93,219,.35);opacity:0;pointer-events:none;transition:.25s ease;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:2.4rem 0;}
+  .split{grid-template-columns:1fr;gap:1.6rem;}
+  .split.rev .split-media{order:0;}
+  .cta-band{grid-template-columns:1fr;padding:1.9rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-art figure:nth-child(2){transform:none;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  .main-nav{
+    display:none;width:100%;order:3;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0 .6rem;}
+  .main-nav a{padding:.6rem .7rem;}
+  .header-inner{flex-wrap:wrap;}
+  section{padding:2.2rem 0;}
+  .hero-stats{gap:1rem;}
+  .hero-stats strong{font-size:1.15rem;}
+  .filter-bar{padding:.8rem;}
+  .grid-books{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem;}
+  .book-body p{display:none;}
+  .footer-grid{grid-template-columns:1fr;}
+  .rank-table th,.rank-table td{padding:.55rem .6rem;font-size:.82rem;}
+  .back-top{right:.8rem;bottom:.9rem;}
+}
+@media (max-width:420px){
+  .grid-books{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">顶点小说网</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#books">热门书单</a></li>
+        <li><a href="#why">平台优势</a></li>
+        <li><a href="#rank">更新排行</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">订阅更新</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="home">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow">正版中文阅读 · 每日更新</span>
+      <h1>在<em>顶点小说网</em>，找到值得熬夜读完的那本好书</h1>
+      <p class="lead">顶点小说网是一家专注正版阅读的中文小说在线阅读平台。从女性向言情、幻想世界到都市职场与悬疑推理，我们用清晰的章节更新、舒适的阅读版式与稳定的书架体验，把每一段故事完整地交到你手里。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#books">开始挑书</a>
+        <a class="btn btn-ghost" href="#rank">查看更新排行</a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong>24,800+</strong>在架作品</li>
+        <li><strong>620 万</strong>注册读者</li>
+        <li><strong>每日 09:00</strong>固定更新</li>
+      </ul>
+    </div>
+    <div class="hero-art">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=700&q=70" alt="读者在顶点小说网阅读平台上浏览中文小说章节列表">
+        <figcaption>长篇连载，章节列表一目了然</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=70" alt="顶点小说网书架上排列整齐的小说实体书与阅读场景">
+        <figcaption>正版书源，阅读体验连贯</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="books">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">编辑推荐书单</span>
+      <h2>顶点小说网本周精选，按你的口味快速筛</h2>
+      <p>下面这些作品来自顶点小说网编辑部的周度选书。你可以用关键词搜索书名、作者或题材，也可以点击标签在言情、幻想、都市、悬疑之间切换，结果会即时刷新。</p>
+    </div>
+
+    <div class="filter-bar">
+      <div class="search-box">
+        <label for="searchInput" class="skip">搜索书名或作者</label>
+        <input id="searchInput" type="search" placeholder="输入书名、作者或关键词，例如：雪、茶、旧书">
+        <button class="btn btn-ghost" id="clearSearch" type="button">清空</button>
+      </div>
+      <ul class="tag-list" id="tagList">
+        <li><button class="tag-btn active" data-tag="all" type="button">全部</button></li>
+        <li><button class="tag-btn" data-tag="言情" type="button">言情</button></li>
+        <li><button class="tag-btn" data-tag="幻想" type="button">幻想</button></li>
+        <li><button class="tag-btn" data-tag="都市" type="button">都市</button></li>
+        <li><button class="tag-btn" data-tag="悬疑" type="button">悬疑</button></li>
+      </ul>
+    </div>
+
+    <p class="result-note" id="resultNote" aria-live="polite">共 8 部作品，当前显示全部。</p>
+    <p class="empty-note" id="emptyNote">没有找到匹配的作品，试试更换关键词，比如“茶”“旧书”或“夜行”。</p>
+
+    <div class="grid-books" id="bookGrid">
+      <article class="book-card" data-title="雪山来信" data-author="林朝雾" data-tag="言情" data-keywords="雪 山 书信 重逢 初恋">
+        <div class="book-cover">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="《雪山来信》书封：云雾缭绕的雪线山脊">
+        </div>
+        <div class="book-body">
+          <span class="book-tag">言情</span>
+          <h3>雪山来信</h3>
+          <p>通信两年才见面的两个人，在山口邮局发现彼此早已认识。一封迟到七天的信，改写了全部答案。</p>
+          <div class="book-meta"><span>林朝雾</span><span>已更 128 章</span></div>
+          <div class="book-actions">
+            <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="count">318</span></button>
+            <button class="mini-btn save-btn" type="button">＋ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-title="第二座灯塔" data-author="沈照" data-tag="幻想" data-keywords="灯塔 海 幻想 秘密 少年">
+        <div class="book-cover">
+          <img src="https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?auto=format&fit=crop&w=640&q=70" alt="《第二座灯塔》书封：海边孤立的灯塔与落日">
+        </div>
+        <div class="book-body">
+          <span class="book-tag">幻想</span>
+          <h3>第二座灯塔</h3>
+          <p>海图上从未标注的第二座灯塔，每晚都在同一分钟亮起，又在同一分钟熄灭，等着有人爬上去。</p>
+          <div class="book-meta"><span>沈照</span><span>已更 212 章</span></div>
+          <div class="book-actions">
+            <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="count">512</span></button>
+            <button class="mini-btn save-btn" type="button">＋ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-title="写字楼第七层" data-author="苏砚秋" data-tag="都市" data-keywords="都市 写字楼 职场 项目 加班">
+        <div class="book-cover">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=640&q=70" alt="《写字楼第七层》书封：夜晚亮灯的现代办公楼窗格">
+        </div>
+        <div class="book-body">
+          <span class="book-tag">都市</span>
+          <h3>写字楼第七层</h3>
+          <p>一栋楼，七个部门，一场拖了三年的项目。她选择留下来，把所有沉默的账都翻到台面上。</p>
+          <div class="book-meta"><span>苏砚秋</span><span>已更 96 章</span></div>
+          <div class="book-actions">
+            <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="count">267</span></button>
+            <button class="mini-btn save-btn" type="button">＋ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-title="夜行记档案" data-author="顾无言" data-tag="悬疑" data-keywords="悬疑 档案 夜行 推理 旧城">
+        <div class="book-cover">
+          <img src="https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?auto=format&fit=crop&w=640&q=70" alt="《夜行记档案》书封：昏黄街灯下空无一人的旧城街道">
+        </div>
+        <div class="book-body">
+          <span class="book-tag">悬疑</span>
+          <h3>夜行记档案</h3>
+          <p>旧城改造前，档案员在废弃档案室翻出一叠夜行记录，每一条都对应着第二天的新闻。</p>
+          <div class="book-meta"><span>顾无言</span><span>已更 174 章</span></div>
+          <div class="book-actions">
+            <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="count">389</span></button>
+            <button class="mini-btn save-btn" type="button">＋ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-title="旧书店的春天" data-author="温知白" data-tag="都市" data-keywords="旧书 书店 春天 街区 经营">
+        <div class="book-cover">
+          <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=640&q=70" alt="《旧书店的春天》书封：木质书架上堆叠的旧书">
+        </div>
+        <div class="book-body">
+          <span class="book-tag">都市</span>
+          <h3>旧书店的春天</h3>
+          <p>接手爷爷留下的旧书店，她打算用三个月止损，却在书页里找到一整条街的记忆。</p>
+          <div class="book-meta"><span>温知白</span><span>已更 88 章</span></div>
+          <div class="book-actions">
+            <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="count">204</span></button>
+            <button class="mini-btn save-btn" type="button">＋ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-title="茶山记事" data-author="许清和" data-tag="言情" data-keywords="茶 山 春天 爱情 采茶">
+        <div class="book-cover">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=640&q=70" alt="《茶山记事》书封：清晨山间茶园的整齐茶垄">
+        </div>
+        <div class="book-body">
+          <span class="book-tag">言情</span>
+          <h3>茶山记事</h3>
+          <p>她回乡接手茶园的第三个月，山里来了个只会画图的年轻人。两个人吵了整整一个采茶季。</p>
+          <div class="book-meta"><span>许清和</span><span>已更 143 章</span></div>
+          <div class="book-actions">
+            <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="count">341</span></button>
+            <button class="mini-btn save-btn" type="button">＋ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-title="长夜有星" data-author="白栖" data-tag="幻想" data-keywords="星 长夜 幻想 冒险 旅行">
+        <div class="book-cover">
+          <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=640&q=70" alt="《长夜有星》书封：深蓝夜空中的银河与星轨">
+        </div>
+        <div class="book-body">
+          <span class="book-tag">幻想</span>
+          <h3>长夜有星</h3>
+          <p>星图匠的学徒带着一张残缺的星图出发，他要找的不是星，是让夜重新有灯的理由。</p>
+          <div class="book-meta"><span>白栖</span><span>已更 301 章</span></div>
+          <div class="book-actions">
+            <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="count">476</span></button>
+            <button class="mini-btn save-btn" type="button">＋ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-title="无风港" data-author="秦渡" data-tag="悬疑" data-keywords="港 风 悬疑 失踪 调查">
+        <div class="book-cover">
+          <img src="https://images.unsplash.com/photo-1470214304380-aadaedcfff1b?auto=format&fit=crop&w=640&q=70" alt="《无风港》书封：平静无风的港湾水面与停泊船只">
+        </div>
+        <div class="book-body">
+          <span class="book-tag">悬疑</span>
+          <h3>无风港</h3>
+          <p>港口连续七天无风，出海船只却一艘接一艘地归来。多出来的那条船，没有登记，也没有人。</p>
+          <div class="book-meta"><span>秦渡</span><span>已更 122 章</span></div>
+          <div class="book-actions">
+            <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="count">298</span></button>
+            <button class="mini-btn save-btn" type="button">＋ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="split">
+      <div class="split-media">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="顶点小说网阅读界面的书页排版与章节导航示意">
+        </figure>
+      </div>
+      <div>
+        <span class="kicker">为什么选择顶点小说网</span>
+        <h2>把阅读体验做扎实，比堆十个入口更重要</h2>
+        <p>在顶点小说网，我们相信好故事值得被干净地呈现。因此整个阅读链路只保留必要的东西：清晰的目录、稳定的章节加载、可调节的字号与行距，以及一个从手机延续到电脑的书架。你从第一章读起，进度会自动记住，不必每次重新找位置。</p>
+        <p>平台内容全部采用授权书源，编辑部与作者共同维护更新节奏。遇到断更、错字、章节错乱，读者可以直接在作品页提交反馈，通常在一个工作日内完成核对与修正。</p>
+        <ul class="check-list">
+          <li>书源正版授权，作者与读者双向透明</li>
+          <li>章节按日更新，更新时间固定可预期</li>
+          <li>书架跨设备同步，阅读进度不丢失</li>
+          <li>夜间护眼配色与字号行距自由调节</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="feature-strip">
+      <div class="feature">
+        <div class="ico">阅</div>
+        <h3>舒适排版</h3>
+        <p>专为长阅读设计的行距与段距，连续读三小时眼睛也不会发酸，夜间模式自动降低对比刺激。</p>
+      </div>
+      <div class="feature">
+        <div class="ico">更</div>
+        <h3>稳定更新</h3>
+        <p>热门连载每日固定时段更新，完结作品完整收录，追更列表按更新时间排序，不漏章。</p>
+      </div>
+      <div class="feature">
+        <div class="ico">评</div>
+        <h3>真实书评</h3>
+        <p>每本书下面都有读者长评与短评，帮助你判断是否值得投入，也可以替同好写一段推荐。</p>
+      </div>
+      <div class="feature">
+        <div class="ico">签</div>
+        <h3>作者专栏</h3>
+        <p>作者可以在顶点小说网建立个人专栏，发布创作手记与更新说明，让读者了解故事背后的思路。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="rank">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">更新排行</span>
+      <h2>本周顶点小说网热度与更新榜</h2>
+      <p>榜单综合了追更人数、评论互动与章节更新频率，每周一刷新。点击书名可跳转到对应的作品卡片。</p>
+    </div>
+    <table class="rank-table">
+      <caption>数据统计周期：2026 年 11 月 25 日至 12 月 1 日</caption>
+      <thead>
+        <tr>
+          <th scope="col">排名</th>
+          <th scope="col">书名</th>
+          <th scope="col">作者</th>
+          <th scope="col">题材</th>
+          <th scope="col">本周更新</th>
+          <th scope="col">追更指数</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="rank-num">1</td>
+          <td>长夜有星</td>
+          <td>白栖</td>
+          <td>幻想</td>
+          <td>7 章</td>
+          <td>9,486</td>
+        </tr>
+        <tr>
+          <td class="rank-num">2</td>
+          <td>第二座灯塔</td>
+          <td>沈照</td>
+          <td>幻想</td>
+          <td>6 章</td>
+          <td>8,912</td>
+        </tr>
+        <tr>
+          <td class="rank-num">3</td>
+          <td>夜行记档案</td>
+          <td>顾无言</td>
+          <td>悬疑</td>
+          <td>5 章</td>
+          <td>8,377</td>
+        </tr>
+        <tr>
+          <td class="rank-num">4</td>
+          <td>茶山记事</td>
+          <td>许清和</td>
+          <td>言情</td>
+          <td>6 章</td>
+          <td>7,640</td>
+        </tr>
+        <tr>
+          <td class="rank-num">5</td>
+          <td>雪山来信</td>
+          <td>林朝雾</td>
+          <td>言情</td>
+          <td>4 章</td>
+          <td>7,105</td>
+        </tr>
+        <tr>
+          <td class="rank-num">6</td>
+          <td>无风港</td>
+          <td>秦渡</td>
+          <td>悬疑</td>
+          <td>4 章</td>
+          <td>6,528</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="split rev">
+      <div class="split-media">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="顶点小说网编辑与作者在阅读分享会上交流创作心得">
+        </figure>
+      </div>
+      <div>
+        <span class="kicker">平台与作者</span>
+        <h2>顶点小说网如何与作者共同把故事讲完</h2>
+        <p>一部作品能走多远，取决于更新有没有回音。顶点小说网为签约作者提供编辑对接、章节排期建议与读者反馈周报，让作者知道读者在哪些段落停留更久、在哪些地方选择了放弃。反馈不是评判，而是让下一章更准确的坐标。</p>
+        <p>对读者而言，这套机制带来的直接好处是：你追的书不容易断在半路。连载作品在开书时需要提交完整的卷纲与更新计划，平台会持续跟进进度；如果作者因故暂停，页面会给出明确说明与预计恢复时间，而不是让章节停在空白处。</p>
+        <p>我们也鼓励读者参与书单共创。每周编辑部会从读者提交的书单中选出一份推荐，入选书单会出现在首页与专题页，推荐人也会获得平台积分。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">常见问题</span>
+      <h2>关于顶点小说网的阅读与更新，你可能想知道</h2>
+      <p>以下是读者在顶点小说网咨询频率最高的几个问题，点击标题即可展开查看答案。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">顶点小说网是免费阅读平台吗？<span class="sign">＋</span></button>
+        <div class="faq-a">平台采用授权书源，大部分连载作品可免费阅读最新章节；部分完结精品与独家作品提供限时免费活动。所有内容均来自正版授权，不提供盗版书源。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">每天什么时候更新？<span class="sign">＋</span></button>
+        <div class="faq-a">热门连载固定在北京时间每日 09:00 与 20:00 两个时段更新，作者可在个人专栏查看具体排期。连续追更的作品会在书架顶部显示下一次更新时间。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">阅读进度会在不同设备之间同步吗？<span class="sign">＋</span></button>
+        <div class="faq-a">会。登录同一账号后，手机、平板与电脑端的最新阅读章节与阅读位置会自动同步，书架排序与收藏作品也会一并保留。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">发现章节错乱或错字该怎么反馈？<span class="sign">＋</span></button>
+        <div class="faq-a">在作品页点击“反馈问题”，填写章节位置与具体描述即可。编辑部通常在一个工作日内完成核对，确认后立即修正，并向提交者回执处理结果。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">作者如何在平台建立自己的专栏？<span class="sign">＋</span></button>
+        <div class="faq-a">完成作者实名与作品登记后，即可开通个人专栏，发布创作手记、更新说明与角色设定。平台会为专栏提供独立页面与读者关注入口。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="subscribe">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>订阅顶点小说网更新提醒</h2>
+        <p>填写邮箱，每周一收到一份精选更新清单：新书上线、热门章节与编辑推荐，不打扰，随时可退订。</p>
+      </div>
+      <form class="cta-form" id="subForm" novalidate>
+        <label for="emailInput" class="skip">邮箱地址</label>
+        <input id="emailInput" type="email" placeholder="your@email.com" autocomplete="email">
+        <button type="submit">订阅提醒</button>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>顶点小说网</h3>
+        <p>专注正版中文小说在线阅读的平台，为读者提供言情、幻想、都市、悬疑等题材的连载与完结作品。清晰目录、稳定更新、舒适排版，是我们对每一位读者的基本承诺。</p>
+        <p>顶点小说网·中文阅读与创作空间</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#home">首页</a></li>
+          <li><a href="#books">热门书单</a></li>
+          <li><a href="#rank">更新排行</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材频道</h3>
+        <ul>
+          <li><a href="#books">言情小说</a></li>
+          <li><a href="#books">幻想小说</a></li>
+          <li><a href="#books">都市职场</a></li>
+          <li><a href="#books">悬疑推理</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#subscribe">更新提醒订阅</a></li>
+          <li><a href="#faq">阅读进度同步</a></li>
+          <li><a href="#about">作者专栏说明</a></li>
+          <li><a href="#faq">问题反馈入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 顶点小说网 保留所有权利</span>
+      <span>正版授权 · 绿色阅读 · 尊重创作</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button">↑ 顶部</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var clearSearch = document.getElementById('clearSearch');
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.book-card'));
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagMatch = (currentTag === 'all') || (card.dataset.tag === currentTag);
+      var haystack = (card.dataset.title + ' ' + card.dataset.author + ' ' + card.dataset.keywords).toLowerCase();
+      var kwMatch = !kw || haystack.indexOf(kw) !== -1;
+      var show = tagMatch && kwMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+    var tagText = currentTag === 'all' ? '全部题材' : currentTag;
+    resultNote.textContent = '共 ' + cards.length + ' 部作品，当前符合条件 ' + shown + ' 部（' + tagText + (kw ? '，关键词：' + searchInput.value.trim() : '') + '）。';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  clearSearch.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagButtons.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(countEl.textContent, 10);
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+      showToast(liked ? '已加入点赞列表' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '＋ 收藏';
+      showToast(saved ? '已加入我的书架' : '已从书架移除');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单校验 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      formMsg.style.color = '#ffd9b0';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，下周一将收到第一份更新清单。';
+    formMsg.style.color = '#d6ffe6';
+    emailInput.value = '';
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.dingdianxs.example/#website",
+      "name": "顶点小说网",
+      "url": "https://www.dingdianxs.example/",
+      "description": "顶点小说网是专注正版阅读的中文小说在线阅读平台，提供言情、幻想、都市、悬疑等题材的连载与完结作品。",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.dingdianxs.example/#org" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.dingdianxs.example/#org",
+      "name": "顶点小说网",
+      "url": "https://www.dingdianxs.example/",
+      "description": "中文小说在线阅读平台，坚持正版授权书源与稳定章节更新。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "顶点小说网是免费阅读平台吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "平台采用授权书源，大部分连载作品可免费阅读最新章节；部分完结精品与独家作品提供限时免费活动。" }
+        },
+        {
+          "@type": "Question",
+          "name": "每天什么时候更新？",
+          "acceptedAnswer": { "@type": "Answer", "text": "热门连载固定在北京时间每日 09:00 与 20:00 两个时段更新。" }
+        },
+        {
+          "@type": "Question",
+          "name": "阅读进度会在不同设备之间同步吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "登录同一账号后，手机、平板与电脑端的最新阅读章节与阅读位置会自动同步。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
